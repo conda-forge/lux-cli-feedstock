@@ -1,5 +1,5 @@
 context:
-  version: "0.55.3"
+  version: "0.55.4"
 
 package:
   name: lux-cli
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/lumen-oss/lux/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: bd39e53aad625589525d80397d35ed2eb4588ffdcbf07d40a64ec950d22951a0
+  sha256: 4ce7d2396fcc5d94e2049c99da92d2d5ab4de4dee7d362e6fdca17ffd29c4d8b
 
 build:
   number: 0
